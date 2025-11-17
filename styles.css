@@ -1,11 +1,9 @@
 
-/* --- Importação de Fonte --- */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap');
 
-/* --- Reset Básico --- */
-/* Reseta margens e preenchimentos padrões do navegador */
+
+
 * {
-    box-sizing: border-box; /* Garante que padding e border não afetem a largura final */
+    box-sizing: border-box; 
 }
 
 body, h1, h2, h3, p, ul, form {
@@ -14,10 +12,10 @@ body, h1, h2, h3, p, ul, form {
 }
 
 body {
-    font-family: 'Inter', sans-serif; /* Fonte moderna */
-    background-color: #f4f4f4; /* Fundo cinza claro */
-    color: #333; /* Texto cinza escuro */
-    line-height: 1.6; /* Espaçamento entre linhas */
+    font-family: 'Inter', sans-serif; 
+    background-color: #f4f4f4;
+    color: #333; 
+    line-height: 1.6;
 }
 
 
@@ -26,11 +24,11 @@ body {
 
 /* --- Cabeçalho --- */
 header {
-    background-color: #014421; /* Verde um pouco mais escuro e sóbrio */
+    background-color: #014421; 
     color: #ffffff;
-    padding: 20px 5%; /* Adiciona padding lateral */
+    padding: 20px 5%; 
     text-align: center;
-    border-bottom: 4px solid #FACC15; /* Amarelo-dourado mais moderno */
+    border-bottom: 4px solid #FACC15; 
 }
 
 header h1 {
