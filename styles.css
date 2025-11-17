@@ -1,0 +1,180 @@
+
+/* --- Importação de Fonte --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap');
+
+/* --- Reset Básico --- */
+/* Reseta margens e preenchimentos padrões do navegador */
+* {
+    box-sizing: border-box; /* Garante que padding e border não afetem a largura final */
+}
+
+body, h1, h2, h3, p, ul, form {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif; /* Fonte moderna */
+    background-color: #f4f4f4; /* Fundo cinza claro */
+    color: #333; /* Texto cinza escuro */
+    line-height: 1.6; /* Espaçamento entre linhas */
+}
+
+
+.container {
+}
+
+/* --- Cabeçalho --- */
+header {
+    background-color: #014421; /* Verde um pouco mais escuro e sóbrio */
+    color: #ffffff;
+    padding: 20px 5%; /* Adiciona padding lateral */
+    text-align: center;
+    border-bottom: 4px solid #FACC15; /* Amarelo-dourado mais moderno */
+}
+
+header h1 {
+    font-size: 2.5em;
+    font-weight: 800; /* Fonte mais pesada para o título principal */
+}
+
+/* --- Navegação --- */
+nav {
+    background-color: #333; /* Fundo escuro */
+    padding: 10px 5%; /* Adiciona padding lateral */
+    text-align: center;
+}
+nav ul {
+    list-style-type: none; /* Remove bolinhas da lista */
+}
+nav ul li {
+    display: inline; /* Coloca os links lado a lado */
+    margin-right: 15px;
+}
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none; /* Remove sublinhado */
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease; /* Transição suave */
+}
+
+nav ul li a:hover {
+    background-color: rgba(19, 19, 19, 0.322);
+    color: #ffffff;
+}
+
+/* --- Conteúdo Principal --- */
+main {
+    padding: 30px 5%; /* Espaçamento interno com folga lateral */
+    max-width: 1100px; /* Largura máxima para o conteúdo principal */
+    margin: 0 auto; /* Centraliza o conteúdo principal na tela */
+    background-color: #ffffff;
+    min-height: 60vh; /* Garante uma altura mínima para o conteúdo */
+}
+main h2 {
+    color: #014421; /* Títulos em verde */
+    margin-top: 20px;
+    margin-bottom: 15px;
+    border-left: 4px solid #FACC15; /* Detalhe lateral em vez de inferior */
+    padding-left: 10px;
+}
+
+/* --- ESTILOS DOS DESTAQUES (MODERNIZADO COM FLEXBOX) --- */
+.destaques {
+    display: flex; /* Ativa o Flexbox */
+    justify-content: space-between; /* Distribui o espaço entre os itens */
+    gap: 20px; /* Espaço entre os itens */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha em telas menores */
+}
+
+.destaque-item {
+    flex: 1; /* Faz com que cada item tente ocupar o mesmo espaço */
+    min-width: 250px; /* Largura mínima antes de quebrar a linha */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden; /* Garante que a imagem não ultrapasse os cantos arredondados */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Efeito suave no hover */
+    text-align: center;
+}
+
+.destaque-item:hover {
+    transform: translateY(-5px); /* Eleva o card ao passar o mouse */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Aumenta a sombra */
+}
+
+.destaque-item img {
+    width: 100%;           /* Faz a imagem ocupar todo o espaço do item */
+    height: 150px;         /* Altura fixa para todas as imagens */
+    object-fit: cover;     /* Impede que a imagem achate ou estique */
+    display: block; /* Remove pequeno espaço que a imagem pode ter embaixo */
+}
+
+.destaque-item p {
+    font-size: 0.9em;
+    padding: 15px; /* Adiciona padding ao texto em vez de margem */
+}
+
+.image-center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 75%;
+    border-radius: 8px;
+}
+
+/* --- Estilos do Formulário de Contato --- */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Inter', sans-serif;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #014421;
+}
+
+/* --- Estilo do Botão do Formulário --- */
+.form-button {
+    width: 100%;
+    padding: 15px;
+    background-color: #014421; /* Verde do cabeçalho */
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.form-button:hover {
+    background-color: #025f2e; /* Um tom de verde um pouco mais claro no hover */
+}
+
+/* --- Estilos do Rodapé --- */
+footer {
+    background-color: #333;
+    color: #ccc; /* Cor do texto um pouco mais clara para melhor contraste */
+    text-align: center;
+    padding: 20px 5%; /* Adiciona padding lateral */
+}
